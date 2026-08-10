@@ -45,7 +45,7 @@ const Navbar = () => {
         </NavLink>
 
         {/* Main Navigation Links */}
-        <nav className={`navbar-links ${open ? 'open' : ''}`}>
+        <nav className={`navbar-links ${open ? 'open' : ''}`} style={{ marginLeft: '-30px' }}>
           {navLinks.map((link) => (
             <NavLink
               key={link.to}
@@ -133,6 +133,33 @@ const Navbar = () => {
           .navbar-toggle {
             z-index: 100;
             position: relative;
+          }
+
+          /* Fix mobile menu visibility */
+          .navbar-links {
+            position: fixed;
+            top: 60px;
+            left: 0;
+            width: 100%;
+            max-height: calc(100vh - 60px);
+            overflow-y: auto;
+            z-index: 99;
+            display: none;
+          }
+
+          .navbar-links.open {
+            display: flex;
+            flex-direction: column;
+          }
+
+          .navbar-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 50;
+            background-color: rgba(0, 0, 0, 0.5);
           }
         }
       `}</style>
