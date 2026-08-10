@@ -379,7 +379,7 @@ const Home = () => {
           <h1 className="hero-brand-title" style={{ letterSpacing: '0.03em', marginTop: '0', marginBottom: '48px', fontSize: '3.6rem', fontWeight: '800' }}>Kreata Designs</h1>
 
           {/* Search Bar */}
-          <div style={{ marginTop: '0px', marginBottom: '20px', width: '100%', display: 'flex', justifyContent: 'center', padding: '0 20px' }}>
+          <div style={{ marginTop: '0px', marginBottom: '20px', width: '100%', display: 'flex', justifyContent: 'center', padding: '0 10px' }}>
             <div className="home-search-input" style={{ padding: '18px 24px', fontSize: '1.15rem', minHeight: '66px', borderRadius: '50px', width: '100%', maxWidth: 'none' }}>
               <FaSearch className="search-icon" />
               <input
