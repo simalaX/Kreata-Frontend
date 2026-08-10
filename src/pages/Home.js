@@ -380,7 +380,7 @@ const Home = () => {
 
           {/* Search Bar */}
           <div style={{ marginTop: '0px', marginBottom: '20px', width: '75%', display: 'flex', justifyContent: 'center', padding: '0 24px' }}>
-            <div className="home-search-input" style={{ padding: '18px 24px', fontSize: '1.15rem', minHeight: '66px', borderRadius: '50px', maxWidth: '2300px', width: '100%' }}>
+            <div className="home-search-input" style={{ padding: '18px 24px', fontSize: '1.15rem', minHeight: '66px', borderRadius: '50px', maxWidth: '2500px', width: '100%' }}>
               <FaSearch className="search-icon" />
               <input
                 type="text"
