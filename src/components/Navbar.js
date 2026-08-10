@@ -45,7 +45,7 @@ const Navbar = () => {
         </NavLink>
 
         {/* Main Navigation Links */}
-        <nav className={`navbar-links ${open ? 'open' : ''}`} style={{ marginLeft: '-30px' }}>
+        <nav className={`navbar-links ${open ? 'open' : ''}`} style={{ marginLeft: '30px' }}>
           {navLinks.map((link) => (
             <NavLink
               key={link.to}
